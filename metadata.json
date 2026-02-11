@@ -1,0 +1,12 @@
+{
+  "name": "Tailscale Indicator",
+  "description": "Controle o Tailscale e visualize hosts conectados diretamente da barra superior",
+  "uuid": "tailscale-indicator@local",
+  "shell-version": [
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://github.com/local/tailscale-indicator",
+  "version": 2
+}

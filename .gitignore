@@ -1,0 +1,22 @@
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Builds
+*.zip
+dist/
+build/
+
+# Logs
+*.log
+
+# Temporary
+tmp/
+temp/
